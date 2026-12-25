@@ -23,14 +23,15 @@ services:
         10.1.1.110 unifi.local.unknown.earth
         10.1.1.130 torrents.local.unknown.earth
         10.1.1.131 immich.local.unknown.earth
-        10.1.1.150 csgo.local.unknown.earth
-        10.1.1.151 cs2.local.unknown.earth
-        10.1.1.153 minecraft.local.unknown.earth
-        10.1.1.154 tmf.local.unknown.earth
         10.1.1.155 wekan.local.unknown.earth
         10.1.1.181 jenkins.local.unknown.earth
         10.1.1.210 docker.local.unknown.earth
-      FTLCONF_misc_etc_dnsmasq_d: "true"
+        10.1.1.210 unknown.earth
+      # 10.1.1.150 csgo.local.unknown.earth
+      # 10.1.1.151 cs2.local.unknown.earth
+      # 10.1.1.153 minecraft.local.unknown.earth
+      # 10.1.1.154 tmf.local.unknown.earth
+      # FTLCONF_misc_etc_dnsmasq_d: "true"
       # FTLCONF_misc_dnsmasq_lines: address=/greyman.space/10.1.1.210
       # FTLCONF_misc_dnsmasq_lines: address=/unknown.earth/10.1.1.210 # no more wildcards :')
     ports:
